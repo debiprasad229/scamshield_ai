@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Build outputs
+dist/
+build/
+*.tsbuildinfo
+
+# Environment files
+.env
+.env.local
+.env.*.local
+apps/*/.env
+apps/*/.env.local
+apps/*/.env.*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# Coverage & test artifacts
+coverage/
+.nyc_output/
+
+# Editor & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Vite / cache
+.vite/
+*.local
+
+# Firebase Hosting / CLI cache
+.firebase/
+firebase-debug*.log
+
+# Exclude internal planning & docs from code repository
+.planning/
+docs/
+
+# Tesseract OCR runtime cache
+*.traineddata

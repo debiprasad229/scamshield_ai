@@ -1,0 +1,29 @@
+services:
+  - type: web
+    name: scamshield-ai-api
+    runtime: node
+    plan: free
+    buildCommand: npm ci && npm run build -w @scamshield/shared && npm run build -w @scamshield/api
+    startCommand: npm run start -w @scamshield/api
+    healthCheckPath: /api/v1/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: API_PREFIX
+        value: /api/v1
+      - key: LOG_LEVEL
+        value: info
+      - key: CORS_ORIGIN
+        value: https://scamshield-ai-6.web.app,https://scamshield-ai-6.firebaseapp.com
+      - key: MONGODB_URI
+        sync: false
+      - key: FIREBASE_PROJECT_ID
+        sync: false
+      - key: FIREBASE_CLIENT_EMAIL
+        sync: false
+      - key: FIREBASE_PRIVATE_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: SAFE_BROWSING_API_KEY
+        sync: false
