@@ -3,7 +3,7 @@ services:
     name: scamshield-ai-api
     runtime: node
     plan: free
-    buildCommand: npm ci && npm run build -w @scamshield/shared && npm run build -w @scamshield/api
+    buildCommand: npm ci --include=dev && npm run build -w @scamshield/shared && npm run build -w @scamshield/api
     startCommand: npm run start -w @scamshield/api
     healthCheckPath: /api/v1/health
     envVars:
