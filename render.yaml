@@ -15,7 +15,7 @@ services:
         value: info
       - key: CORS_ORIGIN
         value: https://scamshield-ai-6.web.app,https://scamshield-ai-6.firebaseapp.com
-      - key: MONGODB_URI 
+      - key: MONGODB_URI
         sync: false
       - key: FIREBASE_PROJECT_ID
         sync: false
